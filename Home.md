@@ -1,4 +1,4 @@
-Welcome to the uswds wiki!
+Welcome to the SF Digital Services Pattern Library wiki!
 
 This repo is a fork of the [USDS Pattern Library](https://github.com/uswds/uswds), customized for the City of San Francisco.
 
